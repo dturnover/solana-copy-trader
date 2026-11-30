@@ -1,20 +1,20 @@
 # Status
 
-Generated 2026-11-24 04:19 UTC. This file is written by a scheduled job -- nobody has to ask for it.
+Generated 2026-11-30 14:11 UTC. This file is written by a scheduled job -- nobody has to ask for it.
 
 ## Collection
 
 - **2,536 closed round trips**, all collector v3, Aug 05 to Nov 23
-- Newest trade **15.3 h old**  ⚠️ collector may be stuck
-- **8 in the last 24h**, 8 in the last 7 days (1.1/day across 2 tracked wallets)
-- **+0 since the last report** (2026-11-23 18:44 UTC)
+- Newest trade **7.0 d old**  ⚠️ collector may be stuck
+- **0 in the last 24h**, 0 in the last 7 days (0.0/day across 2 tracked wallets)
+- **+0 since the last report** (2026-11-24 04:19 UTC)
 
 ## Detection lag
 
 How stale a trade already was when the collector noticed it. This is what execution lag a row actually represents.
 
-- Last 2 days: **median 1.8s**, p90 2.7s (8 rows)
-- Before that: median 15.6s, p90 25.3s (2445 rows)
+- Last 2 days: no rows yet
+- Before that: median 15.6s, p90 25.3s (2453 rows)
 
 ## Has anything been proven yet?
 
@@ -24,17 +24,15 @@ How stale a trade already was when the collector noticed it. This is what execut
 
 | wallet | trades | needs | P&L | win rate | days up | p_luck | last trade |
 |---|---|---|---|---|---|---|---|
-| Cented | 2 | 28 more | +2.49 | 50% | 50% | 0.250 | 108.2 d ago |
-| Sebastian | 1 | 29 more | +2.26 | 100% | 100% | nan | 110.0 d ago |
-| West | 3 | 27 more | +0.08 | 33% | 50% | 0.405 | 55.8 d ago |
+| Cented | 2 | 28 more | +2.49 | 50% | 50% | 0.250 | 114.6 d ago |
+| Sebastian | 1 | 29 more | +2.26 | 100% | 100% | nan | 116.4 d ago |
+| West | 3 | 27 more | +0.08 | 33% | 50% | 0.405 | 62.2 d ago |
 
-- Cented needs 28 more trades; at its recent rate that is roughly 49 days away.
-- Sebastian needs 29 more trades; at its recent rate that is roughly 51 days away.
-- West needs 27 more trades; at its recent rate that is roughly 47 days away.
 
 ## Tracked wallets that have gone quiet
 
-- **Kadenox** — last trade 7.1 d ago. Costs ~43,200 RPC calls/day regardless.
+- **Sheep** — last trade 7.0 d ago. Costs ~43,200 RPC calls/day regardless.
+- **Kadenox** — last trade 13.5 d ago. Costs ~43,200 RPC calls/day regardless.
 
 A silent wallet is not necessarily a dead one: it may be trading somewhere the collector does not parse. Either way it is spending poll budget for nothing.
 
