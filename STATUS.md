@@ -1,19 +1,19 @@
 # Status
 
-Generated 2026-12-01 08:59 UTC. This file is written by a scheduled job -- nobody has to ask for it.
+Generated 2026-12-07 14:04 UTC. This file is written by a scheduled job -- nobody has to ask for it.
 
 ## Collection
 
-- **2,536 closed round trips**, all collector v3, Aug 05 to Nov 23
-- Newest trade **7.8 d old**  ⚠️ collector may be stuck
-- **0 in the last 24h**, 0 in the last 7 days (0.0/day across 2 tracked wallets)
-- **+0 since the last report** (2026-11-30 19:44 UTC)
+- **2,539 closed round trips**, all collector v3, Aug 05 to Dec 07
+- Newest trade **5 min old**
+- **3 in the last 24h**, 3 in the last 7 days (0.4/day across 2 tracked wallets)
+- **+3 since the last report** (2026-12-01 08:59 UTC)
 
 ## Detection lag
 
 How stale a trade already was when the collector noticed it. This is what execution lag a row actually represents.
 
-- Last 2 days: no rows yet
+- Last 2 days: **median 2.6s**, p90 2.7s (3 rows)
 - Before that: median 15.6s, p90 25.3s (2453 rows)
 
 ## Has anything been proven yet?
@@ -24,15 +24,17 @@ How stale a trade already was when the collector noticed it. This is what execut
 
 | wallet | trades | needs | P&L | win rate | days up | p_luck | last trade |
 |---|---|---|---|---|---|---|---|
-| Cented | 2 | 28 more | +2.49 | 50% | 50% | 0.250 | 115.4 d ago |
-| Sebastian | 1 | 29 more | +2.26 | 100% | 100% | nan | 117.2 d ago |
-| West | 3 | 27 more | +0.08 | 33% | 50% | 0.405 | 63.0 d ago |
+| Cented | 2 | 28 more | +2.49 | 50% | 50% | 0.250 | 121.6 d ago |
+| Sebastian | 1 | 29 more | +2.26 | 100% | 100% | nan | 123.4 d ago |
+| West | 3 | 27 more | +0.08 | 33% | 50% | 0.410 | 69.2 d ago |
 
+- Cented needs 28 more trades; at its recent rate that is roughly 131 days away.
+- Sebastian needs 29 more trades; at its recent rate that is roughly 135 days away.
+- West needs 27 more trades; at its recent rate that is roughly 126 days away.
 
 ## Tracked wallets that have gone quiet
 
-- **Sheep** — last trade 7.8 d ago. Costs ~43,200 RPC calls/day regardless.
-- **Kadenox** — last trade 14.3 d ago. Costs ~43,200 RPC calls/day regardless.
+- **Kadenox** — last trade 20.5 d ago. Costs ~43,200 RPC calls/day regardless.
 
 A silent wallet is not necessarily a dead one: it may be trading somewhere the collector does not parse. Either way it is spending poll budget for nothing.
 
@@ -44,7 +46,7 @@ A silent wallet is not necessarily a dead one: it may be trading somewhere the c
 | Dani | UNPROVEN | 147 | +13.95 | 48% | 54% | -21.31 | 0.349 |
 | Cented | INSUFFICIENT | 2 | +2.49 | 50% | 50% | — | 0.250 |
 | Sebastian | INSUFFICIENT | 1 | +2.26 | 100% | 100% | — | — |
-| West | INSUFFICIENT | 3 | +0.08 | 33% | 50% | — | 0.405 |
+| West | INSUFFICIENT | 3 | +0.08 | 33% | 50% | — | 0.410 |
 | Letterbomb | INSUFFICIENT | 1 | -0.50 | 0% | 0% | — | — |
 | dov7 | INSUFFICIENT | 4 | -3.24 | 0% | 0% | -0.87 | 1.000 |
 | Felix | INSUFFICIENT | 12 | -4.18 | 8% | 0% | -5.19 | 0.968 |
@@ -55,14 +57,14 @@ A silent wallet is not necessarily a dead one: it may be trading somewhere the c
 | Monki | LOSING | 88 | -2.65 | 46% | 20% | -9.43 | 0.625 |
 | Boomer | LOSING | 30 | -7.78 | 27% | 19% | -8.50 | 1.000 |
 | Dedmeow5 | LOSING | 44 | -15.72 | 7% | 0% | -15.86 | 1.000 |
-| Zuki | LOSING | 112 | -26.44 | 29% | 20% | -32.61 | 0.997 |
+| Zuki | LOSING | 112 | -26.44 | 29% | 20% | -32.61 | 0.998 |
 | Doji | LOSING | 59 | -41.68 | 20% | 20% | -44.39 | 1.000 |
 | Insyder | LOSING | 193 | -42.79 | 19% | 0% | -48.74 | 1.000 |
 | Kadenox | LOSING | 174 | -50.61 | 44% | 44% | -59.45 | 0.998 |
 | Cope | LOSING | 98 | -54.73 | 18% | 0% | -63.17 | 1.000 |
 | KOREAN | LOSING | 445 | -147.63 | 24% | 0% | -155.55 | 1.000 |
-| Sheep | LOSING | 498 | -165.30 | 31% | 38% | -174.85 | 1.000 |
 | Tom | LOSING | 265 | -171.25 | 26% | 10% | -186.12 | 1.000 |
+| Sheep | LOSING | 501 | -171.94 | 31% | 38% | -181.49 | 1.000 |
 
 `ex-top-3` is P&L with the three best trades removed. A wallet whose edge vanishes there has shown you three good trades, not an edge -- which is how Zuki looked best-in-class on censored data while actually losing 26 SOL.
 
