@@ -1,13 +1,13 @@
 # Status
 
-Generated 2026-12-07 20:12 UTC. This file is written by a scheduled job -- nobody has to ask for it.
+Generated 2026-12-08 06:28 UTC. This file is written by a scheduled job -- nobody has to ask for it.
 
 ## Collection
 
 - **2,539 closed round trips**, all collector v3, Aug 05 to Dec 07
-- Newest trade **6.2 h old**
+- Newest trade **16.5 h old**  ⚠️ collector may be stuck
 - **3 in the last 24h**, 3 in the last 7 days (0.4/day across 2 tracked wallets)
-- **+0 since the last report** (2026-12-07 14:04 UTC)
+- **+0 since the last report** (2026-12-07 20:12 UTC)
 
 ## Detection lag
 
@@ -24,9 +24,9 @@ How stale a trade already was when the collector noticed it. This is what execut
 
 | wallet | trades | needs | P&L | win rate | days up | p_luck | last trade |
 |---|---|---|---|---|---|---|---|
-| Cented | 2 | 28 more | +2.49 | 50% | 50% | 0.250 | 121.9 d ago |
-| Sebastian | 1 | 29 more | +2.26 | 100% | 100% | nan | 123.7 d ago |
-| West | 3 | 27 more | +0.08 | 33% | 50% | 0.410 | 69.4 d ago |
+| Cented | 2 | 28 more | +2.49 | 50% | 50% | 0.250 | 122.3 d ago |
+| Sebastian | 1 | 29 more | +2.26 | 100% | 100% | nan | 124.1 d ago |
+| West | 3 | 27 more | +0.08 | 33% | 50% | 0.410 | 69.9 d ago |
 
 - Cented needs 28 more trades; at its recent rate that is roughly 131 days away.
 - Sebastian needs 29 more trades; at its recent rate that is roughly 135 days away.
@@ -34,7 +34,7 @@ How stale a trade already was when the collector noticed it. This is what execut
 
 ## Tracked wallets that have gone quiet
 
-- **Kadenox** — last trade 20.8 d ago. Costs ~43,200 RPC calls/day regardless.
+- **Kadenox** — last trade 21.2 d ago. Costs ~43,200 RPC calls/day regardless.
 
 A silent wallet is not necessarily a dead one: it may be trading somewhere the collector does not parse. Either way it is spending poll budget for nothing.
 
@@ -105,7 +105,7 @@ Return per copy at 0.25 SOL (measured fees), filled N blocks (~0.4s each) after 
 | Kadenox | -2% (115) | -12% (115) | -12% (115) | -12% (115) | -12% (105) |
 | Pavel | -12% (29) | -12% (29) | -14% (29) | -13% (29) | -15% (29) |
 | Pikalosi | +5% (12) | -11% (12) | -11% (12) | -12% (11) | -20% (11) |
-| Sheep | +8% (415) | -11% (415) | -12% (400) | -12% (385) | -16% (350) |
+| Sheep | +7% (417) | -11% (417) | -12% (402) | -12% (387) | -16% (352) |
 | West | · | · | · | · | · |
 
 ## What we know
