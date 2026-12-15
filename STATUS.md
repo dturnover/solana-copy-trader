@@ -1,13 +1,13 @@
 # Status
 
-Generated 2026-12-15 02:42 UTC. This file is written by a scheduled job -- nobody has to ask for it.
+Generated 2026-12-15 14:42 UTC. This file is written by a scheduled job -- nobody has to ask for it.
 
 ## Collection
 
 - **2,550 closed round trips**, all collector v3, Aug 05 to Dec 14
-- Newest trade **8.1 h old**
+- Newest trade **20.1 h old**  ⚠️ collector may be stuck
 - **11 in the last 24h**, 11 in the last 7 days (1.6/day across 2 tracked wallets)
-- **+0 since the last report** (2026-12-14 19:59 UTC)
+- **+0 since the last report** (2026-12-15 02:42 UTC)
 
 ## Detection lag
 
@@ -24,9 +24,9 @@ How stale a trade already was when the collector noticed it. This is what execut
 
 | wallet | trades | needs | P&L | win rate | days up | p_luck | last trade |
 |---|---|---|---|---|---|---|---|
-| Cented | 2 | 28 more | +2.49 | 50% | 50% | 0.250 | 129.1 d ago |
-| Sebastian | 1 | 29 more | +2.26 | 100% | 100% | nan | 130.9 d ago |
-| West | 3 | 27 more | +0.08 | 33% | 50% | 0.411 | 76.7 d ago |
+| Cented | 2 | 28 more | +2.49 | 50% | 50% | 0.250 | 129.6 d ago |
+| Sebastian | 1 | 29 more | +2.26 | 100% | 100% | nan | 131.4 d ago |
+| West | 3 | 27 more | +0.08 | 33% | 50% | 0.411 | 77.2 d ago |
 
 - Cented needs 28 more trades; at its recent rate that is roughly 36 days away.
 - Sebastian needs 29 more trades; at its recent rate that is roughly 37 days away.
@@ -100,10 +100,10 @@ Return per copy at 0.25 SOL (measured fees), filled N blocks (~0.4s each) after 
 | wallet | same block | first in next block | +1 block | +3 blocks | +10 blocks |
 |---|---|---|---|---|---|
 | 6SB1n4 | -4% (114) | -4% (114) | -4% (114) | -5% (114) | -4% (110) |
-| Kadenox | -2% (115) | -12% (115) | -12% (115) | -12% (115) | -12% (105) |
+| Kadenox | -2% (116) | -12% (116) | -11% (116) | -11% (116) | -12% (106) |
 | Pavel | -12% (29) | -12% (29) | -14% (29) | -13% (29) | -15% (29) |
 | Pikalosi | +5% (12) | -11% (12) | -11% (12) | -12% (11) | -20% (11) |
-| Sheep | +7% (417) | -11% (417) | -12% (402) | -12% (387) | -16% (352) |
+| Sheep | +7% (421) | -12% (421) | -12% (406) | -12% (391) | -16% (354) |
 | West | · | · | · | · | · |
 
 ## What we know
